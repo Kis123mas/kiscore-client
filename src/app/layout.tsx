@@ -20,10 +20,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${poppins.variable} dark`}>
-      <body className="min-h-screen font-sans">
-        {children}
-      </body>
+    <html lang="en" className={`${poppins.variable}`}>
+      <body className="min-h-screen font-sans">{children}</body>
     </html>
   );
 }
